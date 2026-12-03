@@ -10,7 +10,8 @@
         "type": "fabric"
       },
       "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-icon-c216dd8b.png",
-      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-background-88bd2a6c.mp4"
+      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-background-88bd2a6c.mp4",
+      "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-music-5aa29f48.m4a"
     }
   ]
 }
