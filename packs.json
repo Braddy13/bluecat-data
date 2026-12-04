@@ -4,7 +4,7 @@
       "id": "papusafio",
       "name": "PAPUSAFIO",
       "description": "Bienvenidos a PAPUSAFIO, una serie de supervivencia Hardcore donde cada decisión cuenta, cada aventura puede ser la última y la muerte significa perderlo absolutamente todo.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minecraft": "1.21.1",
       "loader": {
         "type": "fabric"
