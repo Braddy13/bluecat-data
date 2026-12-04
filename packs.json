@@ -4,13 +4,13 @@
       "id": "papusafio",
       "name": "PAPUSAFIO",
       "description": "Bienvenidos a PAPUSAFIO, una serie de supervivencia Hardcore donde cada decisión cuenta, cada aventura puede ser la última y la muerte significa perderlo absolutamente todo.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minecraft": "1.21.1",
       "loader": {
         "type": "fabric"
       },
       "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-icon-c216dd8b.png",
-      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-background-88bd2a6c.mp4",
+      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-background-e985419c.mp4",
       "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-music-5aa29f48.m4a",
       "zipUrl": "https://github.com/Braddy13/bluecat-data/releases/download/papusafio-v1.0.0/papusafio-1.0.0.zip",
       "sha256": "aa612ddd80d9761624f25c25194de14e1fdce903718d6ada3e90bb454e8dba04"
