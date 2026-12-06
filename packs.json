@@ -13,6 +13,15 @@
       "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-background-e985419c.mp4",
       "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/papusafio-music-5aa29f48.m4a",
       "zipUrl": "https://github.com/Braddy13/bluecat-data/releases/download/papusafio-v1.0.0/papusafio-1.0.0.zip",
+      "lock": {
+        "codes": [
+          {
+            "id": "8042fbf1",
+            "salt": "d42010bea2c0a7af2f3c867ae5b9d67a",
+            "hash": "0bfb62d77c1fdfbeb165f342dbdca7b37a7dd2c359bfd5c22649c0ac45a6339a"
+          }
+        ]
+      },
       "sha256": "aa612ddd80d9761624f25c25194de14e1fdce903718d6ada3e90bb454e8dba04"
     }
   ],
