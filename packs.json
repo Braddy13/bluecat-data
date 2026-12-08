@@ -169,6 +169,12 @@
       "name": "Moderador de bugs",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-moderador-de-bugs-ae677f7d.png"
+    },
+    {
+      "id": "torneo-de-liga-cobre",
+      "name": "Torneo de Liga Cobre",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-torneo-de-liga-cobre-0ca35c56.png"
     }
   ],
   "capeSettings": {
@@ -373,6 +379,15 @@
           "id": "cdee7489",
           "salt": "950cde7a4c8495c01e509d50baeab053",
           "hash": "b2d7fdcf48c905f54140ec6322d5bbd03a7d00387a07482cd6f0e511e63dcfe7"
+        }
+      ]
+    },
+    "torneo-de-liga-cobre": {
+      "codes": [
+        {
+          "id": "87f80bd6",
+          "salt": "73005a9ab365989526631fae420772b6",
+          "hash": "a665c641edc890ac23571caa70cc19d4a06683fe3193fa88e0610324944e72c0"
         }
       ]
     }
