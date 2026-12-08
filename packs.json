@@ -115,6 +115,12 @@
       "name": "MInecraft Experience",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-minecraft-experience-7658c502.png"
+    },
+    {
+      "id": "moonlight",
+      "name": "MoonLight",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-moonlight-fe8a02df.png"
     }
   ],
   "capeSettings": {
@@ -244,6 +250,15 @@
           "id": "7f570d69",
           "salt": "cbb60dd8a2714f1eca04df3443daa510",
           "hash": "0631f6127cde8b445cc49d82155fd35e9b0982a9b5f6608cf837c8e169d2e780"
+        }
+      ]
+    },
+    "moonlight": {
+      "codes": [
+        {
+          "id": "14afa7db",
+          "salt": "aaa1e829b4f877599f26eca05155eba7",
+          "hash": "2fb452d3a9e7dfadc18e175d2fd18011c7692e59692d2b2cf2d38c2a67cbf63d"
         }
       ]
     }
