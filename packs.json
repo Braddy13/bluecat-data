@@ -139,6 +139,12 @@
       "name": "Iron Golem",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-iron-golem-b0cc0884.png"
+    },
+    {
+      "id": "minecom-2013",
+      "name": "MInecom 2013",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-minecom-2013-153b1a0d.png"
     }
   ],
   "capeSettings": {
@@ -298,6 +304,15 @@
           "id": "786f62ef",
           "salt": "4eff66378c6cfa612e7b6a9509bb6e41",
           "hash": "c892f2024ad75f1aa6a9ee6c0ba7890cce3eb2a2f91254cbb69ba38dc971e764"
+        }
+      ]
+    },
+    "minecom-2013": {
+      "codes": [
+        {
+          "id": "55d7a0a1",
+          "salt": "4a916263ee4b28ed80c59e06ef4c9388",
+          "hash": "e7b72b05df820c833c8d769c1eb37ab7df19be6df9a2f35b8ef5c9f4eebee348"
         }
       ]
     }
