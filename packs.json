@@ -43,6 +43,12 @@
       "name": "Vanilla",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-vanilla-f9a76537.png"
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-twitch-6836989e.png"
     }
   ],
   "capeSettings": {
@@ -63,6 +69,15 @@
     },
     "vanilla": {
       "free": true
+    },
+    "twitch": {
+      "codes": [
+        {
+          "id": "334904a6",
+          "salt": "c604260e2ec65efa03f2bcd0a8df1c62",
+          "hash": "9452019638b7c4c55217aa752499193f1638ec337e1cfe5e44aee28864198ac9"
+        }
+      ]
     }
   },
   "skinServer": "https://bluecat-skins.hazelbraddy123.workers.dev"
