@@ -79,6 +79,12 @@
       "name": "Mojang Office",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-mojang-office-5c294100.png"
+    },
+    {
+      "id": "gold-creeper",
+      "name": "Gold Creeper",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-gold-creeper-99aba02e.png"
     }
   ],
   "capeSettings": {
@@ -160,6 +166,15 @@
           "id": "19a4b70b",
           "salt": "c25fafef7a01874c76cbb7008a41d2b0",
           "hash": "9fef5ff7b65d2539257193816991b76cc9fe0c7af388ac6b521915e02c570f73"
+        }
+      ]
+    },
+    "gold-creeper": {
+      "codes": [
+        {
+          "id": "80e26603",
+          "salt": "0503d3b69015172186c6254e2ab9601d",
+          "hash": "8a1b7964a12caebdacfb73c4c11359e6a13b17af9641fd44ce991fc053523eef"
         }
       ]
     }
