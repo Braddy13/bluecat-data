@@ -37,6 +37,12 @@
       "name": "Creeper",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-creeper-0b4f4ee1.png"
+    },
+    {
+      "id": "vanilla",
+      "name": "Vanilla",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-vanilla-f9a76537.png"
     }
   ],
   "capeSettings": {
@@ -53,6 +59,9 @@
       "free": true
     },
     "creeper": {
+      "free": true
+    },
+    "vanilla": {
       "free": true
     }
   },
