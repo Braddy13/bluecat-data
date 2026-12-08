@@ -181,6 +181,12 @@
       "name": "Oxeye Black",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-oxeye-black-7706b5f5.png"
+    },
+    {
+      "id": "snow-man",
+      "name": "Snow Man",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-snow-man-23ec737f.png"
     }
   ],
   "capeSettings": {
@@ -403,6 +409,15 @@
           "id": "e33abe1e",
           "salt": "d898bdaf771ceddaa64ffef1269cf375",
           "hash": "d8b901a58ba52f52e80eb3544ce9ed14b77afc8c449a649f3f01f219055b4dbf"
+        }
+      ]
+    },
+    "snow-man": {
+      "codes": [
+        {
+          "id": "08aaa132",
+          "salt": "38073575a4e6e5f2c595f8a4b69700f3",
+          "hash": "5668b1c097694249fe587cb5d6f4f6bf0c22f155e06c0d11145120b39b17f774"
         }
       ]
     }
