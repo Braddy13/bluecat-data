@@ -64,6 +64,15 @@
     "luna": {
       "free": true
     },
+    "inmigracion": {
+      "codes": [
+        {
+          "id": "33a30b57",
+          "salt": "a0c9beaa5291d34c84cd241c3bb581e4",
+          "hash": "23c859853be0c58a2fb17d03625853f8c3b17835762d6bdca1f1e74e7dd38126"
+        }
+      ]
+    },
     "creeper": {
       "free": true
     },
