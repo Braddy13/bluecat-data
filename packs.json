@@ -157,6 +157,12 @@
       "name": "Minecon 2011",
       "rarity": "Legendaria",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-minecon-2011-953cac8b.png"
+    },
+    {
+      "id": "mojang-staff",
+      "name": "Mojang Staff",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-mojang-staff-5786fe99.png"
     }
   ],
   "capeSettings": {
@@ -343,6 +349,15 @@
           "id": "c454e9ae",
           "salt": "3e8ca71393a54870c0b831e3dd4181b9",
           "hash": "ec8e1095bcc608d15d7152b83e19160dd6342deb77a378786965db2ee66de4e0"
+        }
+      ]
+    },
+    "mojang-staff": {
+      "codes": [
+        {
+          "id": "5a56e0e8",
+          "salt": "a20489b81c2e81843dbee0763e0bb6e8",
+          "hash": "a306fa1aef92a1b5223a63e54729a015e37bde3100e9e3352fcd6420fb68da24"
         }
       ]
     }
