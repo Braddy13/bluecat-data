@@ -85,6 +85,12 @@
       "name": "Gold Creeper",
       "rarity": "Legendaria",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-gold-creeper-99aba02e.png"
+    },
+    {
+      "id": "mesa-de-crafteo",
+      "name": "Mesa de crafteo",
+      "rarity": "Común",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-mesa-de-crafteo-762a585b.png"
     }
   ],
   "capeSettings": {
@@ -177,6 +183,9 @@
           "hash": "8a1b7964a12caebdacfb73c4c11359e6a13b17af9641fd44ce991fc053523eef"
         }
       ]
+    },
+    "mesa-de-crafteo": {
+      "free": true
     }
   },
   "skinServer": "https://bluecat-skins.hazelbraddy123.workers.dev"
