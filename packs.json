@@ -205,17 +205,35 @@
         }
       ]
     },
+    "aurora": {
+      "free": true
+    },
     "luna": {
       "free": true
     },
+    "neon": {
+      "free": true
+    },
+    "neon_pulso": {
+      "free": true
+    },
+    "atardecer": {
+      "free": true
+    },
+    "gato": {
+      "free": true
+    },
+    "bosque": {
+      "free": true
+    },
+    "hielo": {
+      "free": true
+    },
+    "ocean": {
+      "free": true
+    },
     "inmigracion": {
-      "codes": [
-        {
-          "id": "33a30b57",
-          "salt": "a0c9beaa5291d34c84cd241c3bb581e4",
-          "hash": "23c859853be0c58a2fb17d03625853f8c3b17835762d6bdca1f1e74e7dd38126"
-        }
-      ]
+      "free": true
     },
     "creeper": {
       "free": true
@@ -260,13 +278,7 @@
       ]
     },
     "home2025": {
-      "codes": [
-        {
-          "id": "c4e3993b",
-          "salt": "4bb575a318ed51112a964f9c9c8a4b30",
-          "hash": "2a23214f438bf7f07a23adaf0a10b225d6b2dff6644bec2444de341c834025dc"
-        }
-      ]
+      "free": true
     },
     "mojang-office": {
       "codes": [
