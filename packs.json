@@ -97,6 +97,12 @@
       "name": "Green Event",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-green-event-6259c7c5.png"
+    },
+    {
+      "id": "corona-2",
+      "name": "Corona",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-corona-2-56c35628.png"
     }
   ],
   "capeSettings": {
@@ -199,6 +205,15 @@
           "id": "999ef082",
           "salt": "ef3d9f7d917fdcce79e6a4dc8eca76b7",
           "hash": "f4406e20298a9d1e2df2713de603487f73c7566c6a68548f10393938e2b9f489"
+        }
+      ]
+    },
+    "corona-2": {
+      "codes": [
+        {
+          "id": "6709ad86",
+          "salt": "801545b32395943971efd38393f7a07c",
+          "hash": "457055d69109e6bd7dfb20edfa08ea4fb208783cf788a5eb4657eac806afee17"
         }
       ]
     }
