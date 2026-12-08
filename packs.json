@@ -187,6 +187,12 @@
       "name": "Snow Man",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-snow-man-23ec737f.png"
+    },
+    {
+      "id": "prismarina",
+      "name": "Prismarina",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-prismarina-d8f8d13a.png"
     }
   ],
   "capeSettings": {
@@ -418,6 +424,15 @@
           "id": "08aaa132",
           "salt": "38073575a4e6e5f2c595f8a4b69700f3",
           "hash": "5668b1c097694249fe587cb5d6f4f6bf0c22f155e06c0d11145120b39b17f774"
+        }
+      ]
+    },
+    "prismarina": {
+      "codes": [
+        {
+          "id": "5ed9fd55",
+          "salt": "b6b3f16abe5940f3a6d4fd25ee6f67cd",
+          "hash": "596ed71fa241aee45716f5243bbc5ee7c68b368273783ddef79bc65b78253b65"
         }
       ]
     }
