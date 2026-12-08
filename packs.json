@@ -25,7 +25,14 @@
       "sha256": "aa612ddd80d9761624f25c25194de14e1fdce903718d6ada3e90bb454e8dba04"
     }
   ],
-  "capes": [],
+  "capes": [
+    {
+      "id": "inmigracion",
+      "name": "Inmigración",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-inmigracion-2340c0e0.png"
+    }
+  ],
   "capeSettings": {
     "bluecat": {
       "codes": [
@@ -39,5 +46,6 @@
     "luna": {
       "free": true
     }
-  }
+  },
+  "skinServer": "https://bluecat-skins.hazelbraddy123.workers.dev"
 }
