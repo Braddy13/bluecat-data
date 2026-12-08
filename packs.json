@@ -55,6 +55,12 @@
       "name": "TikTok",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-tiktok-77065df7.png"
+    },
+    {
+      "id": "amenaza-del-nether",
+      "name": "Amenaza del Nether",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-amenaza-del-nether-ff0a0e19.png"
     }
   ],
   "capeSettings": {
@@ -100,6 +106,15 @@
           "id": "7423a17e",
           "salt": "2ec50d0d5d4daef0f036b7b2dfe17d22",
           "hash": "71559946058b7c1410e6d7368b7ddef2edd4b2c359c6881f1d6fbf415729c3c4"
+        }
+      ]
+    },
+    "amenaza-del-nether": {
+      "codes": [
+        {
+          "id": "81bbb086",
+          "salt": "dede54a42b55dda601b3defa6e721db9",
+          "hash": "35ea737807cf067d77cee55849f3ea1353184e28d42880b19e537222fb6a03a0"
         }
       ]
     }
