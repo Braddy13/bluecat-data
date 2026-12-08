@@ -151,6 +151,12 @@
       "name": "Golden Pickaxe",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-golden-pickaxe-a2e8d97e.png"
+    },
+    {
+      "id": "minecon-2011",
+      "name": "Minecon 2011",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-minecon-2011-953cac8b.png"
     }
   ],
   "capeSettings": {
@@ -328,6 +334,15 @@
           "id": "9851ccbb",
           "salt": "e991b338b83b98e2f1c2aa47e1fe3f42",
           "hash": "f67e1ed4733c302d39f2ce66bc27d0f1642bddf159bfe41ab91f45ca3c757794"
+        }
+      ]
+    },
+    "minecon-2011": {
+      "codes": [
+        {
+          "id": "c454e9ae",
+          "salt": "3e8ca71393a54870c0b831e3dd4181b9",
+          "hash": "ec8e1095bcc608d15d7152b83e19160dd6342deb77a378786965db2ee66de4e0"
         }
       ]
     }
