@@ -67,6 +67,12 @@
       "name": "Pink Cherry Blossom",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-pink-cherry-blossom-be05a2d9.png"
+    },
+    {
+      "id": "home2025",
+      "name": "Home2025",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-home2025-25fec8a5.png"
     }
   ],
   "capeSettings": {
@@ -130,6 +136,15 @@
           "id": "83dd9620",
           "salt": "3477dc04b7e1c0dbf653697a93bc22db",
           "hash": "0193e5465563e18ad5f500717669dd0d73328c1b718300b367640ba9c47a399e"
+        }
+      ]
+    },
+    "home2025": {
+      "codes": [
+        {
+          "id": "c4e3993b",
+          "salt": "4bb575a318ed51112a964f9c9c8a4b30",
+          "hash": "2a23214f438bf7f07a23adaf0a10b225d6b2dff6644bec2444de341c834025dc"
         }
       ]
     }
