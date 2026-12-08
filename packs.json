@@ -23,6 +23,28 @@
         ]
       },
       "sha256": "aa612ddd80d9761624f25c25194de14e1fdce903718d6ada3e90bb454e8dba04"
+    },
+    {
+      "id": "cobbleverse",
+      "name": "CobbleVerse",
+      "description": "Un mundo donde la aventura, la exploración y los Pokémon se unen para ofrecerte una experiencia única de Minecraft.\n\nExplora vastos territorios, descubre nuevos Pokémon, captura a tus favoritos, entrénalos y conviértete en un verdadero maestro Pokémon. Enfréntate a desafíos, construye tu propio hogar, descubre estructuras misteriosas y vive aventuras junto a tus amigos.",
+      "version": "1.0.0",
+      "minecraft": "1.21.1",
+      "loader": {
+        "type": "fabric"
+      },
+      "lock": {
+        "codes": [
+          {
+            "id": "ff66b7e5",
+            "salt": "cd682e6258ec619f7d934fadf9538b8d",
+            "hash": "e76e4faf477bf817bb1da21f083428c479912dfe4f48158ad8977ec89f9e2c54"
+          }
+        ]
+      },
+      "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-icon-2bf58856.png",
+      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-background-4580ac2f.mp4",
+      "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-music-7ff9be99.mp3"
     }
   ],
   "capes": [
