@@ -49,6 +49,12 @@
       "name": "Twitch",
       "rarity": "Rara",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-twitch-6836989e.png"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "rarity": "Rara",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-tiktok-77065df7.png"
     }
   ],
   "capeSettings": {
@@ -85,6 +91,15 @@
           "id": "334904a6",
           "salt": "c604260e2ec65efa03f2bcd0a8df1c62",
           "hash": "9452019638b7c4c55217aa752499193f1638ec337e1cfe5e44aee28864198ac9"
+        }
+      ]
+    },
+    "tiktok": {
+      "codes": [
+        {
+          "id": "7423a17e",
+          "salt": "2ec50d0d5d4daef0f036b7b2dfe17d22",
+          "hash": "71559946058b7c1410e6d7368b7ddef2edd4b2c359c6881f1d6fbf415729c3c4"
         }
       ]
     }
