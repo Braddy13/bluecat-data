@@ -103,6 +103,12 @@
       "name": "Corona",
       "rarity": "Legendaria",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-corona-2-56c35628.png"
+    },
+    {
+      "id": "red-hero",
+      "name": "Red Hero",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-red-hero-36c98d67.png"
     }
   ],
   "capeSettings": {
@@ -214,6 +220,15 @@
           "id": "6709ad86",
           "salt": "801545b32395943971efd38393f7a07c",
           "hash": "457055d69109e6bd7dfb20edfa08ea4fb208783cf788a5eb4657eac806afee17"
+        }
+      ]
+    },
+    "red-hero": {
+      "codes": [
+        {
+          "id": "95c90d82",
+          "salt": "95d5c9bd37ce15616bb05e9ca2fd09a3",
+          "hash": "cfb79866e82fa10aa4d1709c80ef8bff10840bd031f672c60573e3a94dcb037c"
         }
       ]
     }
