@@ -145,6 +145,12 @@
       "name": "MInecom 2013",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-minecom-2013-153b1a0d.png"
+    },
+    {
+      "id": "golden-pickaxe",
+      "name": "Golden Pickaxe",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-golden-pickaxe-a2e8d97e.png"
     }
   ],
   "capeSettings": {
@@ -313,6 +319,15 @@
           "id": "55d7a0a1",
           "salt": "4a916263ee4b28ed80c59e06ef4c9388",
           "hash": "e7b72b05df820c833c8d769c1eb37ab7df19be6df9a2f35b8ef5c9f4eebee348"
+        }
+      ]
+    },
+    "golden-pickaxe": {
+      "codes": [
+        {
+          "id": "9851ccbb",
+          "salt": "e991b338b83b98e2f1c2aa47e1fe3f42",
+          "hash": "f67e1ed4733c302d39f2ce66bc27d0f1642bddf159bfe41ab91f45ca3c757794"
         }
       ]
     }
