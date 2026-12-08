@@ -121,6 +121,12 @@
       "name": "MoonLight",
       "rarity": "Legendaria",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-moonlight-fe8a02df.png"
+    },
+    {
+      "id": "muneco-de-nieve",
+      "name": "Muñeco de Nieve",
+      "rarity": "Común",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-muneco-de-nieve-d994bcf1.png"
     }
   ],
   "capeSettings": {
@@ -261,6 +267,9 @@
           "hash": "2fb452d3a9e7dfadc18e175d2fd18011c7692e59692d2b2cf2d38c2a67cbf63d"
         }
       ]
+    },
+    "muneco-de-nieve": {
+      "free": true
     }
   },
   "skinServer": "https://bluecat-skins.hazelbraddy123.workers.dev"
