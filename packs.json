@@ -127,6 +127,12 @@
       "name": "Muñeco de Nieve",
       "rarity": "Común",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-muneco-de-nieve-d994bcf1.png"
+    },
+    {
+      "id": "enderman",
+      "name": "Enderman",
+      "rarity": "Legendaria",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-enderman-e7dfea16.png"
     }
   ],
   "capeSettings": {
@@ -270,6 +276,15 @@
     },
     "muneco-de-nieve": {
       "free": true
+    },
+    "enderman": {
+      "codes": [
+        {
+          "id": "5a1cd415",
+          "salt": "3299cc1e8e1586325272edd76e64ffe6",
+          "hash": "9a0efac522623716e728314c9c2ff95fe163e3c8424ad6dc48546880ac608c2f"
+        }
+      ]
     }
   },
   "skinServer": "https://bluecat-skins.hazelbraddy123.workers.dev"
