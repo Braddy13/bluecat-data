@@ -61,6 +61,12 @@
       "name": "Amenaza del Nether",
       "rarity": "Épica",
       "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-amenaza-del-nether-ff0a0e19.png"
+    },
+    {
+      "id": "pink-cherry-blossom",
+      "name": "Pink Cherry Blossom",
+      "rarity": "Épica",
+      "texture": "https://github.com/Braddy13/bluecat-data/releases/download/media/cape-pink-cherry-blossom-be05a2d9.png"
     }
   ],
   "capeSettings": {
@@ -115,6 +121,15 @@
           "id": "81bbb086",
           "salt": "dede54a42b55dda601b3defa6e721db9",
           "hash": "35ea737807cf067d77cee55849f3ea1353184e28d42880b19e537222fb6a03a0"
+        }
+      ]
+    },
+    "pink-cherry-blossom": {
+      "codes": [
+        {
+          "id": "83dd9620",
+          "salt": "3477dc04b7e1c0dbf653697a93bc22db",
+          "hash": "0193e5465563e18ad5f500717669dd0d73328c1b718300b367640ba9c47a399e"
         }
       ]
     }
