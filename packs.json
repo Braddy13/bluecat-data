@@ -231,13 +231,7 @@
       "free": true
     },
     "aurora_viva": {
-      "codes": [
-        {
-          "id": "503b4684",
-          "salt": "222ed3281421da06da6d5a7c3c716568",
-          "hash": "bcc2bc4229a858444df8d8060836b6c6703e5527f3ba2ad207f68f50bd0e0097"
-        }
-      ]
+      "free": true
     },
     "luna": {
       "free": true
@@ -246,7 +240,13 @@
       "free": true
     },
     "neon_pulso": {
-      "free": true
+      "codes": [
+        {
+          "id": "279721e6",
+          "salt": "35d761762980950a804b6eddac83a957",
+          "hash": "99de1ddde8903ae7849cbd4a3e3f6606c1abb1f379360c9f4f22a10ef8f8f20f"
+        }
+      ]
     },
     "atardecer": {
       "free": true
