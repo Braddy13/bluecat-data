@@ -33,6 +33,9 @@
       "loader": {
         "type": "fabric"
       },
+      "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-icon-2bf58856.png",
+      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-background-4580ac2f.mp4",
+      "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-music-7ff9be99.mp3",
       "lock": {
         "codes": [
           {
@@ -41,10 +44,7 @@
             "hash": "e76e4faf477bf817bb1da21f083428c479912dfe4f48158ad8977ec89f9e2c54"
           }
         ]
-      },
-      "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-icon-2bf58856.png",
-      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-background-4580ac2f.mp4",
-      "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/cobbleverse-music-7ff9be99.mp3"
+      }
     }
   ],
   "capes": [
@@ -229,6 +229,15 @@
     },
     "aurora": {
       "free": true
+    },
+    "aurora_viva": {
+      "codes": [
+        {
+          "id": "503b4684",
+          "salt": "222ed3281421da06da6d5a7c3c716568",
+          "hash": "bcc2bc4229a858444df8d8060836b6c6703e5527f3ba2ad207f68f50bd0e0097"
+        }
+      ]
     },
     "luna": {
       "free": true
