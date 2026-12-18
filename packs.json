@@ -45,6 +45,28 @@
           }
         ]
       }
+    },
+    {
+      "id": "dead-world-z",
+      "name": "DEAD WORLD Z",
+      "description": "El mundo ha caído y la humanidad está al borde de la extinción. Sobrevive a un apocalipsis zombi, explora un mundo devastado, reúne recursos y construye refugios. Cada día es una nueva lucha por sobrevivir. ¿Podrás resistir?",
+      "version": "1.0.0",
+      "minecraft": "1.21.1",
+      "loader": {
+        "type": "vanilla"
+      },
+      "lock": {
+        "codes": [
+          {
+            "id": "ed2f20cb",
+            "salt": "f35b4c8bfcdd9ade42503f69efc07d7d",
+            "hash": "91bcc62b234d36a7764409cfe7ecd6582c9cabcd9c666db98eeda9561f5604fb"
+          }
+        ]
+      },
+      "icon": "https://github.com/Braddy13/bluecat-data/releases/download/media/dead-world-z-icon-654260f1.jpeg",
+      "background": "https://github.com/Braddy13/bluecat-data/releases/download/media/dead-world-z-background-e8e0a102.mp4",
+      "music": "https://github.com/Braddy13/bluecat-data/releases/download/media/dead-world-z-music-1142da39.mp3"
     }
   ],
   "capes": [
